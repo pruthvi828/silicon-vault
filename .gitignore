@@ -1,0 +1,24 @@
+﻿# Quartus Prime generated / temporary build artifacts
+quartus/db/
+quartus/incremental_db/
+quartus/output_files/*
+!quartus/output_files/*.sof
+quartus/simulation/
+quartus/*.qws
+quartus/*.bak
+quartus/*.done
+quartus/*.summary
+quartus/*.rpt
+
+# ModelSim / Icarus temp artifacts
+sim/work/
+sim/transcript
+sim/vsim.wlf
+sim/*.vvp
+sim/*.vcd
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
